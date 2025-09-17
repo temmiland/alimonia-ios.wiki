@@ -9,9 +9,9 @@ You can use [Sideloady](https://sideloadly.io) to sign and install the IPA file.
 
 ## 📸 Screenshots
 
-<img src="https://github.com/user-attachments/assets/13f647e9-fda2-459d-ae88-a17162fb6afa" width="300">
-<img src="https://github.com/user-attachments/assets/84cf5b6d-f72f-4e67-ac6e-28d6ec09e977" width="300">
-<img src="https://github.com/user-attachments/assets/4409c0c9-161d-4b59-952e-2d654a08f79a" width="300">
+<img src="https://github.com/user-attachments/assets/13f647e9-fda2-459d-ae88-a17162fb6afa" width="280">
+<img src="https://github.com/user-attachments/assets/84cf5b6d-f72f-4e67-ac6e-28d6ec09e977" width="280">
+<img src="https://github.com/user-attachments/assets/4409c0c9-161d-4b59-952e-2d654a08f79a" width="280">
 
 ## ℹ️ Status
 
