@@ -3,9 +3,9 @@
 **alimonia-ios** was the very first attempt to realize the idea of *alimonia* as a native iOS application.  
 The project was later discontinued, and development has since shifted to [**alimonia-app**](https://github.com/temmiland/alimonia-app), a cross-platform app built with **Expo / React Native**.  
 
-## 📖 Table of Contents
+## 📖 Install unsigned IPA
 
-- 
+You can use [Sideloady](https://sideloadly.io) to sign and install the IPA file.
 
 ## ℹ️ Status
 
